@@ -207,3 +207,5 @@ webkebidanan/
 ## 👩‍⚕️ Kontak & Dukungan
 Untuk pertanyaan teknis maupun pembaruan sistem informasi, silakan menghubungi **Divisi Kominfo HIMA Kebidanan Universitas Pahlawan Tuanku Tambusai**.
 
+#   w e b s i t e _ h i m a _ k e b i d a n a n  
+ 
